@@ -34,5 +34,5 @@ echo "Your report text here..." | python summarize_agent.py
 You need an AgentControl config named `report-summarizer-agent` (completion mode)
 with targeting on in the environment your `LD_SDK_KEY` points at. Its system
 message must include `{{skill}}` and its user message `{{report_text}}`. The
-[tutorial](https://launchdarkly.com/docs/tutorials/tessl-security-gate) shows how
+[tutorial](https://launchdarkly.com/docs/tutorials/tessl-security-gate?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=agent_control&utm_content=tessl_security_gate) shows how
 to create it, or set `LD_AI_CONFIG_KEY` to point at your own.
